@@ -1,0 +1,595 @@
+/*start global rule */
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0%;
+  padding: 0px;
+}
+body a {
+  text-decoration: none;
+  margin: 0%;
+}
+body h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a {
+  margin: 0%;
+  padding: 0%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.section-padding {
+  padding: 50px 0px;
+  background-color: #a95050;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+/* end global rule */
+
+/* start navbar */
+.navbar {
+  background-color: rgb(67, 65, 65);
+  width: 100%;
+  height: 70px;
+  padding-top: 10px;
+  position: fixed;
+  z-index: 555;
+}
+.navbar .container {
+  position: relative;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .container .logo img {
+  width: 55%;
+  display: block;
+}
+
+.navbar .container .links {
+  width: 500px;
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.navbar .container .links .content-links {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+
+.navbar .container .links .content-links a {
+  width: 100%;
+  font-family: Alegreya;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 32px;
+  color: rgb(224, 220, 210);
+  text-align: center;
+}
+
+.navbar .container .links .content-links a:hover {
+  color: rgba(255, 239, 120, 0.568);
+}
+
+.navbar .container .links .content-links a span {
+  width: 100%;
+}
+/* end navbar */
+
+/* start header */
+.header {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-image: url(./images/imgi_3_drew-coffman-1872.jpg);
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+}
+/* end header */
+
+/* start \header  */
+.header .container {
+  position: relative;
+  height: 400px;
+  width: 600px;
+  justify-content: flex-end;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  align-content: flex-end;
+}
+
+.header .container .header-contact p {
+  width: 100%;
+  font-family: "Alegreya Sans", sans-serif;
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 45px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.header .container .header-contact h1 {
+  font-family: "Alegreya Sans";
+  font-size: 76px;
+  font-weight: 400;
+  line-height: 91px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.header .container .header-buttms {
+  width: 100%;
+  padding: 5px;
+  height: auto;
+}
+
+.header .container .header-buttms button {
+  padding: 5px;
+  height: 55px;
+  width: 120px;
+  border-radius: 5px;
+  border: 2px solid #fff;
+}
+
+.header .container .header-buttms button {
+  font-family: "Alegreya Sans";
+  font-weight: 700;
+  line-height: 22px;
+  font-size: medium;
+}
+
+.header .container .header-buttms button.learn {
+  color: rgba(255, 255, 255, 0.92);
+  background-color: rgb(69, 73, 57);
+  border-color: transparent;
+}
+
+.header .container .header-buttms button.contact {
+  color: rgba(255, 255, 255, 0.92);
+  background-color: transparent;
+}
+
+.header .container .header-buttms button:hover {
+  color: rgb(32, 32, 32);
+  background-color: #fff;
+  cursor: pointer;
+}
+/* end header  */
+
+/* start section1 */
+.section1 {
+  position: relative;
+  display: flex;
+  background-color: #fff;
+  height: auto;
+  width: 100%;
+  padding: 70px 0px;
+}
+
+.section1 .container {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+}
+
+.section1 .container .contact-img {
+  width: 50%;
+}
+
+.section1 .container .contact-img img {
+  padding: 20px;
+  display: block;
+  width: 95%;
+}
+
+.section1 .container .contact-info {
+  padding-left: 20px;
+  text-align: left;
+  width: 50%;
+}
+
+.section1 .container .contact-info h2 {
+  padding: 30px 0px;
+  font-family: "Alegreya", serif;
+  font-size: 32px;
+  line-height: 44px;
+  font-weight: 400;
+  color: rgb(48, 48, 48);
+}
+
+.section1 .container .contact-info p {
+  font-family: "Alegreya Sans";
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 32px;
+  color: rgb(104, 104, 104);
+}
+
+.section1 .container .contact-info .icons ul {
+  padding: 0%;
+  margin: 0%;
+  left: 0%;
+  list-style: none;
+}
+
+.section1 .container .contact-info .icons ul li {
+  position: relative;
+  padding: 10px 0px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.section1 .container .contact-info .icons ul li i {
+  position: relative;
+  text-align: center;
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: rgb(142, 119, 84);
+  font-size: 20px;
+  line-height: 44px;
+  border: 1px solid rgba(156, 155, 155, 0.619);
+}
+
+.section1 .container .contact-info .icons ul li span {
+  padding-left: 10px;
+  width: auto;
+  font-family: "Alegreya Sans";
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 32px;
+  color: rgb(104, 104, 104);
+}
+/* end section1 */
+/* start our baking */
+.our-baking {
+  position: relative;
+  display: flex;
+  background-color: #f8f8f8;
+  width: 100%;
+  padding: 70px 0px;
+}
+
+.our-baking .container {
+  padding: 10px 20px;
+  width: 100%;
+}
+
+.our-baking .container .title h3 {
+  padding: 10px;
+  font-family: "Alegreya Sans";
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 40px;
+  color: rgb(48, 48, 48);
+}
+
+.our-baking .container .title p {
+  padding: 10px;
+  font-family: "Alegreya Sans";
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 32px;
+  color: rgb(104, 104, 104);
+}
+
+.our-baking .container .donts-box {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 25px 10px;
+}
+
+.our-baking .container .donts-box .card {
+  width: 30%;
+}
+
+.our-baking .container .donts-box .card .card-img img {
+  display: block;
+  width: 100%;
+}
+
+.our-baking .container .donts-box .card .card-contant h4 {
+  font-family: "Alegreya Sans";
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 30px;
+  color: rgb(48, 48, 48);
+}
+.our-baking .container .donts-box .card .card-contant p {
+  padding: 10px 0px;
+  font-family: "Alegreya Sans";
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 32px;
+  color: rgb(104, 104, 104);
+}
+/* end our banking */
+
+/* start contact-information */
+.contact-section {
+  position: relative;
+  display: flex;
+  background-color: #efefef;
+  height: auto;
+  width: 100%;
+  padding: 70px 0px;
+}
+
+.contact-section .container {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+}
+
+.contact-section .container .contact-ifram {
+  width: 50%;
+}
+
+.contact-section .container .contact-ifram iframe {
+  padding: 20px;
+  display: block;
+  width: 100%;
+}
+
+.contact-section .container .contact-info {
+  padding-left: 20px;
+  text-align: left;
+  width: 50%;
+}
+
+.contact-section .container .contact-info h2 {
+  padding: 30px 0px;
+  font-family: "Alegreya", serif;
+  font-size: 32px;
+  line-height: 44px;
+  font-weight: 400;
+  color: rgb(48, 48, 48);
+}
+
+.contact-section .container .contact-info p {
+  font-family: "Alegreya Sans";
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 32px;
+  color: rgb(104, 104, 104);
+}
+
+.contact-section .container .contact-info .icons ul {
+  padding: 0%;
+  margin: 0%;
+  left: 0%;
+  list-style: none;
+}
+
+.contact-section .container .contact-info .icons ul li {
+  position: relative;
+  padding: 10px 0px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.contact-section .container .contact-info .icons ul li i {
+  position: relative;
+  text-align: center;
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  background-color: rgb(142, 119, 84);
+  color: #fff;
+  font-size: 20px;
+  line-height: 44px;
+  border: 1px solid rgba(156, 155, 155, 0.619);
+}
+
+.contact-section .container .contact-info .icons ul li span {
+  padding-left: 10px;
+  width: auto;
+  font-family: "Alegreya Sans";
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 32px;
+  color: rgb(104, 104, 104);
+}
+/* end contact information */
+/* start footer */
+.footer {
+  position: relative;
+  display: flex;
+  background-color: #2a2727;
+  width: 100%;
+  padding: 40px 0px;
+}
+
+.footer .container {
+  text-align: left;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+  padding: 0px 30px;
+}
+
+.footer .container .item {
+  width: 25%;
+}
+
+.footer .container .item h2 {
+  padding: 20px 0px;
+  font-family: "Alegreya Sans";
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 25px;
+  color: rgb(255, 255, 255);
+}
+
+.footer .container .item p {
+  font-family: "Alegreya Sans";
+  font-weight: 400;
+  line-height: 30px;
+  color: rgb(150, 150, 150);
+  padding-top: 12px;
+}
+
+.footer .container .item ul {
+  text-align: left;
+  list-style: none;
+  padding: 0px 0px 0px 5px;
+}
+
+.footer .container .item ul li {
+  align-items: center;
+  padding: 10px 0px 20px;
+  border-bottom: 1px solid #636363ad;
+}
+
+.footer .container .item ul li span {
+  font-family: "Alegreya Sans";
+  font-weight: 400;
+  line-height: 30px;
+  color: rgb(150, 150, 150);
+}
+
+.footer .container .item .details h3 a {
+  color: rgb(150, 150, 150);
+}
+
+.footer .container .item ul .not {
+  padding-top: 0%;
+}
+
+.footer .container .item ul .active {
+  border-bottom: none;
+}
+
+.footer .container .item .details {
+  padding-left: 10px;
+}
+
+.footer .container .item .details h3 {
+  font-family: "Alegreya Sans";
+  font-weight: 400;
+  line-height: 30px;
+  color: rgb(150, 150, 150);
+  padding: 20px 0px;
+  border-bottom: 1px solid #636363ad;
+}
+
+.footer .container .item .details h3 i {
+  padding-right: 5px;
+}
+
+.footer .container .item .details .active {
+  border-bottom: none;
+}
+
+.end {
+  background-color: black;
+  position: relative;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+
+.end .box {
+  padding: 10px;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 300px;
+  height: 200px;
+  text-align: center;
+}
+
+.end .box .box-img {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+.end .box .box-img img {
+  align-items: flex-end;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.end .box .box-content {
+  width: 100%;
+}
+
+.end .box .box-content p {
+  color: #fff;
+  padding: 20px;
+  width: 100%;
+}
+
+.end .box .box-content .box-icons {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.end .box .box-content .box-icons i {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #3a3939;
+  color: #f8f8f877;
+}
+
+.end .box .box-content .box-icons i:hover {
+  cursor: pointer;
+  color: #fff;
+}
+/* end footer */
